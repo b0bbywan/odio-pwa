@@ -13,6 +13,7 @@
     "test:watch": "NODE_OPTIONS=--no-experimental-webstorage vitest"
   },
   "overrides": {
+    "glob": "^14.0.6",
     "minimatch": "^11.0.10",
     "serialize-javascript": ">=7.0.3",
     "@babel/core": "^7.29.6"
