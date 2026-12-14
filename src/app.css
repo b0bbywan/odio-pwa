@@ -1256,6 +1256,14 @@ a.np-text:hover .np-title {
 	margin-bottom: 4px;
 }
 
+.status-screen-icon.warning {
+	color: var(--warning);
+}
+
+.status-screen-icon.danger {
+	color: var(--danger);
+}
+
 .status-screen-title {
 	font-size: 1.2rem;
 	font-weight: 700;
