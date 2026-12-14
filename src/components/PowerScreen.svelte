@@ -23,7 +23,7 @@
 		<h2 class="status-screen-title">{event === 'reboot' ? 'Server is rebooting' : 'Server is shutting down'}</h2>
 		<p class="status-screen-body">Waiting for comeback&hellip;</p>
 	{:else}
-		<svg class="status-screen-icon" style="color: var(--warning)" viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5">
+		<svg class="status-screen-icon warning" viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5">
 			<path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
 			<line x1="12" y1="2" x2="12" y2="12" />
 		</svg>
