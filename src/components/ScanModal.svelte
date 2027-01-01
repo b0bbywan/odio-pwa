@@ -72,7 +72,7 @@
 		{/if}
 
 		{#if scanner.phase === 'done'}
-			<div class="scan-summary" class:warn={!scanner.results.length}>
+			<div class={['scan-summary', { warn: !scanner.results.length }]}>
 				<strong>{title}</strong>
 				{#if !scanner.scope}
 					<span>

@@ -62,8 +62,7 @@
 
 		{#if hasStatusMessage}
 			<div
-				class="card-status-message"
-				class:warn={status === 'blocked' || status === 'cors'}
+				class={['card-status-message', { warn: status === 'blocked' || status === 'cors' }]}
 			>
 				<small>
 					{#if status === 'cors'}

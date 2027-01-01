@@ -39,7 +39,7 @@
 			aria-describedby="scan-target-help"
 		/>
 	</label>
-	<p id="scan-target-help" class="scan-hint" class:error={!!scanner.error}>
+	<p id="scan-target-help" class={['scan-hint', { error: !!scanner.error }]}>
 		{scanner.error ||
 			'An IP, or a network with its mask: 192.168.1.0/24 or 192.168.1.0/255.255.255.0. Leave empty to look for your network automatically.'}
 	</p>

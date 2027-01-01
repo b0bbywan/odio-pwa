@@ -38,7 +38,7 @@
 	}
 </script>
 
-<nav class="top-bar" class:reconnecting>
+<nav class={['top-bar', { reconnecting }]}>
 	<button class="btn-icon btn-home" onclick={onhome ?? goHome} title="Back to list">
 		<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
 			<path d="M3 10.5 12 3l9 7.5" />

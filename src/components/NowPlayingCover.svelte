@@ -23,8 +23,7 @@
 		onclick={() => zoom?.showModal()}
 	>
 		<img
-			class="np-cover"
-			class:paused={player.playback_status !== 'Playing'}
+			class={['np-cover', { paused: player.playback_status !== 'Playing' }]}
 			src={coverUrl}
 			alt=""
 			onerror={() => (failedCover = coverUrl ?? null)}

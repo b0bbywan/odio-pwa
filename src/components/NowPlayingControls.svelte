@@ -33,8 +33,7 @@
 		{/if}
 		{#if canPlayPause}
 			<button
-				class="np-btn primary"
-				class:paused={!playing}
+				class={['np-btn primary', { paused: !playing }]}
 				title={playing ? 'Pause' : 'Play'}
 				aria-label={playing ? 'Pause' : 'Play'}
 				onclick={() => send('play_pause')}
