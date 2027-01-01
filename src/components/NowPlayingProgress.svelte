@@ -27,7 +27,7 @@
 	<div class="np-progress">
 		<span>{formatTime(position)}</span>
 		<div class="np-bar" aria-hidden="true">
-			<div class="np-bar-fill" class:paused={!playing} style:width="{(position / length) * 100}%"></div>
+			<div class={['np-bar-fill', { paused: !playing }]} style:width="{(position / length) * 100}%"></div>
 		</div>
 		<span>{formatTime(length)}</span>
 	</div>
